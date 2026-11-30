@@ -4,7 +4,7 @@ Contributions to other people's projects, grouped by status. Status comes from G
 
 Last updated: 2026-11-30
 
-**11 merged, 11 open, 1 closed.**
+**11 merged, 21 open, 1 closed.**
 
 ## Merged
 
@@ -37,6 +37,16 @@ Last updated: 2026-11-30
 | Rockcraft | [#1469](https://github.com/canonical/rockcraft/pull/1469) | Clarifies how to exit the Multipass VM in the 12-factor tutorials (fix for [#1467](https://github.com/canonical/rockcraft/issues/1467)). | Waiting for review. |
 | Rockcraft | [#1470](https://github.com/canonical/rockcraft/pull/1470) | Moves the Included or excluded files section so it sits directly after Project requirements on the 12-factor extension reference pages (fix for [#1465](https://github.com/canonical/rockcraft/issues/1465)). | Waiting for review. |
 | Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Review feedback addressed (Nov 29), CI is green, waiting for re-review. |
+| Rockcraft | [#1475](https://github.com/canonical/rockcraft/pull/1475) | Adds complete `rockcraft.yaml` examples, included from the profile templates, to the six 12-factor extension reference pages (fix for [#1464](https://github.com/canonical/rockcraft/issues/1464)). | Opened Nov 30, waiting for review. |
+| Grafana Beyla | [#3343](https://github.com/grafana/beyla/pull/3343) | Adds one page for the Linux package install modes and the Alloy-first startup order, linked from the installer prompts (fix for [#3333](https://github.com/grafana/beyla/issues/3333)). | Opened Nov 30, waiting for review. |
+| Canonical Tenant Service | [#221](https://github.com/canonical/tenant-service/pull/221) | Adds an AGENTS.md with the repository architecture and coding guidelines (fix for [#217](https://github.com/canonical/tenant-service/issues/217)). | Opened Nov 30, waiting for review. |
+| Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Opened Nov 30, waiting for review. |
+| NVIDIA CUDA-Q Pulse | [#409](https://github.com/NVIDIA/cudaq-pulse/pull/409) | Checks the name and the factory given to `register_quantum_system` and raises `InvalidTypeError` at registration (fix for [#392](https://github.com/NVIDIA/cudaq-pulse/issues/392)). | Opened Nov 30, waiting for review. |
+| NVIDIA CUDA-Q Pulse | [#410](https://github.com/NVIDIA/cudaq-pulse/pull/410) | Refuses a float, bool or string for `levels` in `simulate()` instead of truncating it with `int()` (fix for [#367](https://github.com/NVIDIA/cudaq-pulse/issues/367)). | Opened Nov 30, waiting for review. |
+| NVIDIA cuDF Spark | [#17183](https://github.com/NVIDIA/cudf-spark/pull/17183) | Records the first release of 11 configs whose Since Version said Unreleased (fix for [#17149](https://github.com/NVIDIA/cudf-spark/issues/17149)). | Opened Nov 30, waiting for review. |
+| Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Moves off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | Opened Nov 30, waiting for review. |
+| pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | Opened Nov 30, waiting for review. |
+| Argo Rollouts Datadog plugin | [#26](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/26) | Adds a `gate` source that runs a Datadog Deployment Gate evaluation as an analysis measurement (fix for [#24](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/issues/24)). | Opened Nov 30, waiting for review. |
 
 ## Closed
 
