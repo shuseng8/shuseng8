@@ -2,14 +2,16 @@
 
 Contributions to other people's projects, grouped by status. Status comes from GitHub and is updated when a PR changes state. An open PR is not an accepted one.
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
-**9 merged, 13 open, 1 closed.**
+**11 merged, 11 open, 1 closed.**
 
 ## Merged
 
 | Project | PR | What it does |
 | --- | --- | --- |
+| OpenSearch SQL | [#5992](https://github.com/opensearch-project/sql/pull/5992) | Returns HTTP 400 for an empty cursor on `_plugins/_sql` and `_plugins/_sql/close` (fix for [#5983](https://github.com/opensearch-project/sql/issues/5983)). Merged Nov 30, 2026. |
+| OpenSearch SQL | [#5955](https://github.com/opensearch-project/sql/pull/5955) | Accepts a single value in `mvindex` and date/time values in `split`. Merged Nov 30, 2026. |
 | pgAdmin | [#10881](https://github.com/pgadmin-org/pgadmin4/pull/10881) | Adds Query Tool autocomplete tests for reusing results when there is text after the cursor (follow-up for [#10819](https://github.com/pgadmin-org/pgadmin4/issues/10819)). Merged Nov 27, 2026. |
 | pgAdmin | [#10835](https://github.com/pgadmin-org/pgadmin4/pull/10835) | Remembers the last used folder per purpose in Desktop file dialogs. Merged Nov 27, 2026. |
 | MAAS Terraform Modules | [#132](https://github.com/canonical/maas-terraform-modules/pull/132) | Updates the Testflinger action and turns on its built-in retries for flaky bare-metal test runs. Merged Nov 26, 2026. |
@@ -26,9 +28,7 @@ Last updated: 2026-11-29
 | --- | --- | --- | --- |
 | Keycloak | [#54849](https://github.com/keycloak/keycloak/pull/54849) | Rejects empty or blank credential labels in the Account API and in the OTP and Passkey setup flows. | Approved by vaceksimon, needs a second approval. |
 | OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | Waiting for review. Two flaky integration tests failed; asked a maintainer to re-run. |
-| OpenSearch SQL | [#5955](https://github.com/opensearch-project/sql/pull/5955) | Accepts a single value in `mvindex` and date/time values in `split`. | Approved by Swiddis, bugFix label added. Asked for a re-run of unrelated failures at 3:03 PM IST; no reply yet. |
-| OpenSearch SQL | [#5992](https://github.com/opensearch-project/sql/pull/5992) | Returns HTTP 400 for an empty cursor on `_plugins/_sql` and `_plugins/_sql/close` (fix for [#5983](https://github.com/opensearch-project/sql/issues/5983)). | Approved by Swiddis, bugFix label added. Asked for a re-run of unrelated failures at 3:03 PM IST; no reply yet. |
-| OpenSearch SQL | [#5993](https://github.com/opensearch-project/sql/pull/5993) | Supports casting boolean to double and float in the Calcite engine (fix for [#5987](https://github.com/opensearch-project/sql/issues/5987)). | Approved by Swiddis, bugFix label added. Asked for a re-run at 3:03 PM IST; no reply yet. Security IT failures are teardown/PIT errors, not the boolean-cast change. |
+| OpenSearch SQL | [#5993](https://github.com/opensearch-project/sql/pull/5993) | Supports casting boolean to double and float in the Calcite engine (fix for [#5987](https://github.com/opensearch-project/sql/issues/5987)). | Approved by Swiddis, bugFix label added. Approved; asked for a re-run of failed jobs Nov 29. Security IT failures are teardown/PIT errors, not the boolean-cast change. |
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Spring LDAP | [#1951](https://github.com/spring-projects/spring-ldap/pull/1951) | Deprecates the DIGEST-MD5 authentication strategy, citing RFC 6331, and points to simple bind over TLS as the replacement. | Waiting for review. |
 | Argo CD | [#31139](https://github.com/argoproj/argo-cd/pull/31139) | Automatically collapses the application status panel on short windows so more of the tree, network, or list view stays visible. | CI passed, CodeRabbit comments addressed, waiting for review. |
