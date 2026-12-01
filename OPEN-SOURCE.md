@@ -4,7 +4,7 @@ Contributions to other people's projects, grouped by status. Status comes from G
 
 Last updated: 2026-12-01
 
-**16 merged, 15 open, 2 closed.**
+**16 merged, 14 open, 3 closed.**
 
 ## Merged
 
@@ -31,7 +31,7 @@ Last updated: 2026-12-01
 
 | Project | PR | What it does | State |
 | --- | --- | --- | --- |
-| Keycloak | [#54849](https://github.com/keycloak/keycloak/pull/54849) | Rejects empty or blank credential labels in the Account API and in the OTP and Passkey setup flows. | Approved by vaceksimon, needs a second approval. |
+| Keycloak | [#54849](https://github.com/keycloak/keycloak/pull/54849) | Rejects empty or blank credential labels in the Account API and in the OTP and Passkey setup flows. | Addressed vaceksimon's Dec 1 review (removed the label-prompt tests and trimmed the upgrade note). Waiting for re-review. |
 | OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | Waiting for review. Two flaky integration tests failed; asked a maintainer to re-run. |
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Spring LDAP | [#1951](https://github.com/spring-projects/spring-ldap/pull/1951) | Deprecates the DIGEST-MD5 authentication strategy, citing RFC 6331, and points to simple bind over TLS as the replacement. | Waiting for review. |
@@ -40,9 +40,8 @@ Last updated: 2026-12-01
 | Rockcraft | [#1470](https://github.com/canonical/rockcraft/pull/1470) | Moves the Included or excluded files section so it sits directly after Project requirements on the 12-factor extension reference pages (fix for [#1465](https://github.com/canonical/rockcraft/issues/1465)). | Approved by asanvaq (Nov 30). Ready to merge. |
 | Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Review feedback addressed (Nov 29), CI is green, waiting for re-review. |
 | Rockcraft | [#1475](https://github.com/canonical/rockcraft/pull/1475) | Adds complete `rockcraft.yaml` examples, included from the profile templates, to the six 12-factor extension reference pages (fix for [#1464](https://github.com/canonical/rockcraft/issues/1464)). | Opened Nov 30, waiting for review. |
-| Canonical Tenant Service | [#221](https://github.com/canonical/tenant-service/pull/221) | Adds an AGENTS.md with the repository architecture and coding guidelines (fix for [#217](https://github.com/canonical/tenant-service/issues/217)). | Opened Nov 30, rebased onto latest main, waiting for review. |
 | Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Opened Nov 30, waiting for review. |
-| NVIDIA cuDF Spark | [#17183](https://github.com/NVIDIA/cudf-spark/pull/17183) | Records the first release of 11 configs whose Since Version said Unreleased (fix for [#17149](https://github.com/NVIDIA/cudf-spark/issues/17149)). | Approved by amahussein (Nov 30). Retargeted to release/26.12; Unhex set to Unreleased and 17 first-release versions corrected per review. |
+| NVIDIA cuDF Spark | [#17183](https://github.com/NVIDIA/cudf-spark/pull/17183) | Records the first release of 11 configs whose Since Version said Unreleased (fix for [#17149](https://github.com/NVIDIA/cudf-spark/issues/17149)). | Retargeted to release/26.12; Unhex set to Unreleased and 17 first-release versions corrected per amahussein's review. Waiting for re-review. |
 | Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Moves off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | Opened Nov 30, waiting for review. |
 | pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); review comments addressed, waiting for re-review. |
 | Argo Rollouts Datadog plugin | [#26](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/26) | Adds a `gate` source that runs a Datadog Deployment Gate evaluation as an analysis measurement (fix for [#24](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/issues/24)). | Opened Nov 30, waiting for review. |
@@ -51,5 +50,6 @@ Last updated: 2026-12-01
 
 | Project | PR | What it does | State |
 | --- | --- | --- | --- |
+| Canonical Tenant Service | [#221](https://github.com/canonical/tenant-service/pull/221) | Would have added an AGENTS.md with the repository architecture and coding guidelines (fix for [#217](https://github.com/canonical/tenant-service/issues/217)). | Closed by nsklikas on Dec 1, 2026: AGENTS.md is a sensitive file they want the team to implement internally; please wait for confirmation on the issue before starting work. |
 | Grafana Beyla | [#3343](https://github.com/grafana/beyla/pull/3343) | Would have added one page for the Linux package install modes and the Alloy-first startup order, linked from the installer prompts (fix for [#3333](https://github.com/grafana/beyla/issues/3333)). | Closed by marctc on Nov 30, 2026: please get the issue assigned first, sign the CLA and commits, and keep PR descriptions shorter. |
 | Spring Cloud AWS | [#1730](https://github.com/awspring/spring-cloud-aws/pull/1730) | Would have managed the `aws-crt` version alongside the AWS SDK version in the bill of materials. | Closed by MatejNedic on Nov 29, 2026: depend on `aws-crt-client` instead, so the CRT version follows the SDK BOM automatically. |
