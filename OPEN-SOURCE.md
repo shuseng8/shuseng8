@@ -2,14 +2,16 @@
 
 Contributions to other people's projects, grouped by status. Status comes from GitHub and is updated when a PR changes state. An open PR is not an accepted one.
 
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
-**16 merged, 14 open, 3 closed.**
+**18 merged, 12 open, 3 closed.**
 
 ## Merged
 
 | Project | PR | What it does |
 | --- | --- | --- |
+| Rockcraft | [#1470](https://github.com/canonical/rockcraft/pull/1470) | Moves the Included or excluded files section so it sits directly after Project requirements on the 12-factor extension reference pages (fix for [#1465](https://github.com/canonical/rockcraft/issues/1465)). Merged Dec 2, 2026. |
+| NVIDIA cuDF Spark | [#17183](https://github.com/NVIDIA/cudf-spark/pull/17183) | Records the first release of 11 configs whose Since Version said Unreleased (fix for [#17149](https://github.com/NVIDIA/cudf-spark/issues/17149)). Merged Dec 2, 2026. |
 | NVIDIA CUDA-Q Pulse | [#410](https://github.com/NVIDIA/cudaq-pulse/pull/410) | Refuses a float, bool or string for `levels` in `simulate()` instead of truncating it with `int()` (fix for [#367](https://github.com/NVIDIA/cudaq-pulse/issues/367)). Merged Nov 30, 2026. |
 | NVIDIA aicr | [#4052](https://github.com/NVIDIA/aicr/pull/4052) | Pins the argocd, flux, and argocd-helm bundler READMEs with golden files (fix for [#4039](https://github.com/NVIDIA/aicr/issues/4039)). Merged Nov 30, 2026. |
 | NVIDIA CUDA-Q Pulse | [#409](https://github.com/NVIDIA/cudaq-pulse/pull/409) | Checks the name and the factory given to `register_quantum_system` and raises `InvalidTypeError` at registration (fix for [#392](https://github.com/NVIDIA/cudaq-pulse/issues/392)). Merged Nov 30, 2026. |
@@ -31,20 +33,18 @@ Last updated: 2026-12-01
 
 | Project | PR | What it does | State |
 | --- | --- | --- | --- |
-| Keycloak | [#54849](https://github.com/keycloak/keycloak/pull/54849) | Rejects empty or blank credential labels in the Account API and in the OTP and Passkey setup flows. | Addressed vaceksimon's Dec 1 review (removed the label-prompt tests and trimmed the upgrade note). Waiting for re-review. |
-| OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | Waiting for review. Two flaky integration tests failed; asked a maintainer to re-run. |
+| Keycloak | [#54849](https://github.com/keycloak/keycloak/pull/54849) | Rejects empty or blank credential labels in the Account API and in the OTP and Passkey setup flows. | Rebased onto latest main (Dec 3), waiting for vaceksimon's re-review. |
+| OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | vibrantvarun confirmed the fix (Dec 2) and asked for boundary tests; tests added and rebased (Dec 3), waiting for re-review. |
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Spring LDAP | [#1951](https://github.com/spring-projects/spring-ldap/pull/1951) | Deprecates the DIGEST-MD5 authentication strategy, citing RFC 6331, and points to simple bind over TLS as the replacement. | Waiting for review. |
 | Argo CD | [#31139](https://github.com/argoproj/argo-cd/pull/31139) | Automatically collapses the application status panel on short windows so more of the tree, network, or list view stays visible. | CI passed, CodeRabbit comments addressed, waiting for review. |
-| Rockcraft | [#1469](https://github.com/canonical/rockcraft/pull/1469) | Clarifies how to exit the Multipass VM in the 12-factor tutorials (fix for [#1467](https://github.com/canonical/rockcraft/issues/1467)). | asanvaq requested changes (Nov 30); admonition and host-shell warning addressed, rebased onto latest main, waiting for re-review. |
-| Rockcraft | [#1470](https://github.com/canonical/rockcraft/pull/1470) | Moves the Included or excluded files section so it sits directly after Project requirements on the 12-factor extension reference pages (fix for [#1465](https://github.com/canonical/rockcraft/issues/1465)). | Approved by asanvaq (Nov 30). Ready to merge. |
-| Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Review feedback addressed (Nov 29), CI is green, waiting for re-review. |
-| Rockcraft | [#1475](https://github.com/canonical/rockcraft/pull/1475) | Adds complete `rockcraft.yaml` examples, included from the profile templates, to the six 12-factor extension reference pages (fix for [#1464](https://github.com/canonical/rockcraft/issues/1464)). | Opened Nov 30, waiting for review. |
-| Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Opened Nov 30, waiting for review. |
-| NVIDIA cuDF Spark | [#17183](https://github.com/NVIDIA/cudf-spark/pull/17183) | Records the first release of 11 configs whose Since Version said Unreleased (fix for [#17149](https://github.com/NVIDIA/cudf-spark/issues/17149)). | Retargeted to release/26.12; Unhex set to Unreleased and 17 first-release versions corrected per amahussein's review. Waiting for re-review. |
-| Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Moves off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | Opened Nov 30, waiting for review. |
+| Rockcraft | [#1469](https://github.com/canonical/rockcraft/pull/1469) | Clarifies how to exit the Multipass VM in the 12-factor tutorials (fix for [#1467](https://github.com/canonical/rockcraft/issues/1467)). | asanvaq asked for more specific exit steps (Dec 1); both exit steps now spelled out in all six tutorials, waiting for re-review. |
+| Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Approved by YongGoose (Dec 1). Ready to merge. |
+| Rockcraft | [#1475](https://github.com/canonical/rockcraft/pull/1475) | Adds complete `rockcraft.yaml` examples, included from the profile templates, to the six 12-factor extension reference pages (fix for [#1464](https://github.com/canonical/rockcraft/issues/1464)). | asanvaq requested collapsible examples (Dec 2); examples now in Sphinx Design dropdowns, waiting for re-review. |
+| Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Blocked on arm64 spread runners ([#1276](https://github.com/canonical/craft-application/issues/1276)), waiting on maintainers. |
+| Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Moves off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | Waiting for maintainer CI approval and review. |
 | pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); review comments addressed, waiting for re-review. |
-| Argo Rollouts Datadog plugin | [#26](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/26) | Adds a `gate` source that runs a Datadog Deployment Gate evaluation as an analysis measurement (fix for [#24](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/issues/24)). | Opened Nov 30, waiting for review. |
+| Argo Rollouts Datadog plugin | [#26](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/26) | Adds a `gate` source that runs a Datadog Deployment Gate evaluation as an analysis measurement (fix for [#24](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/issues/24)). | Rebased onto main after [#25](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/25) and [#27](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/27) (Dec 3); noted `onError` does not apply to gates. Waiting for review. |
 
 ## Closed
 
