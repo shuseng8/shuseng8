@@ -2,9 +2,9 @@
 
 Contributions to other people's projects, grouped by status. Status comes from GitHub and is updated when a PR changes state. An open PR is not an accepted one.
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
-**18 merged, 12 open, 3 closed.**
+**18 merged, 11 open, 4 closed.**
 
 ## Merged
 
@@ -42,7 +42,6 @@ Last updated: 2026-12-05
 | Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Approved by YongGoose (Dec 1). Rebased onto latest main (Dec 5). CI is green; ready to merge. |
 | Rockcraft | [#1475](https://github.com/canonical/rockcraft/pull/1475) | Adds complete `rockcraft.yaml` examples, included from the profile templates, to the six 12-factor extension reference pages (fix for [#1464](https://github.com/canonical/rockcraft/issues/1464)). | asanvaq requested collapsible examples (Dec 2); erinecon approved with a wording nit (Dec 3); wording applied on all six pages (Dec 5). Rebased onto main, including [#1470](https://github.com/canonical/rockcraft/pull/1470) and [#1478](https://github.com/canonical/rockcraft/pull/1478) (Dec 5). Waiting for asanvaq's re-review. |
 | Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Blocked on arm64 spread runners ([#1276](https://github.com/canonical/craft-application/issues/1276)), waiting on maintainers. |
-| Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Moves off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | slachiewicz's review follow-up applied (Dec 5): declare `maven-resolver-util` in test scope and give plugin artifacts Maven 3's jar handler settings. Verify and PR Signal workflows are waiting for a maintainer to approve the run. Waiting for re-review. |
 | pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); review comments addressed, waiting for re-review. |
 | Argo Rollouts Datadog plugin | [#26](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/26) | Adds a `gate` source that runs a Datadog Deployment Gate evaluation as an analysis measurement (fix for [#24](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/issues/24)). | Rebased onto main after [#28](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/28)–[#33](https://github.com/argoproj-labs/rollouts-plugin-metric-datadog/pull/33) (Dec 5). mubarak-j will review this week. |
 
@@ -50,6 +49,7 @@ Last updated: 2026-12-05
 
 | Project | PR | What it does | State |
 | --- | --- | --- | --- |
+| Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Would have moved off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | Closed by author (Dec 6, 2026): not continuing. |
 | Canonical Tenant Service | [#221](https://github.com/canonical/tenant-service/pull/221) | Would have added an AGENTS.md with the repository architecture and coding guidelines (fix for [#217](https://github.com/canonical/tenant-service/issues/217)). | Closed by nsklikas on Dec 1, 2026: AGENTS.md is a sensitive file they want the team to implement internally; please wait for confirmation on the issue before starting work. |
 | Grafana Beyla | [#3343](https://github.com/grafana/beyla/pull/3343) | Would have added one page for the Linux package install modes and the Alloy-first startup order, linked from the installer prompts (fix for [#3333](https://github.com/grafana/beyla/issues/3333)). | Closed by marctc on Nov 30, 2026: please get the issue assigned first, sign the CLA and commits, and keep PR descriptions shorter. |
 | Spring Cloud AWS | [#1730](https://github.com/awspring/spring-cloud-aws/pull/1730) | Would have managed the `aws-crt` version alongside the AWS SDK version in the bill of materials. | Closed by MatejNedic on Nov 29, 2026: depend on `aws-crt-client` instead, so the CRT version follows the SDK BOM automatically. |
