@@ -2,7 +2,7 @@
 
 Contributions to other people's projects, grouped by status. Status comes from GitHub and is updated when a PR changes state. An open PR is not an accepted one.
 
-Last updated: 2026-12-09
+Last updated: 2026-12-11
 
 **21 merged, 8 open, 4 closed.**
 
@@ -37,7 +37,7 @@ Last updated: 2026-12-09
 | Project | PR | What it does | State |
 | --- | --- | --- | --- |
 | Keycloak | [#54849](https://github.com/keycloak/keycloak/pull/54849) | Rejects empty or blank credential labels in the Account API and in the OTP and Passkey setup flows. | Rebased onto latest main again (Dec 8) to resolve an upgrade-notes conflict; tests pass. One unrelated flaky Base IT test failed in CI; a re-run was asked for (Dec 9). Approved by vaceksimon; waiting for a code-owners review. |
-| OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | vibrantvarun confirmed the fix (Dec 2) and asked for boundary tests; tests added and rebased (Dec 3). Asked for a re-run of a flaky Multi-Node Integ Test (Dec 5). martin-gaievski reviewed (Dec 7) and asked for a follow-up issue about a pre-existing collapse-collector problem; opened as [#2122](https://github.com/opensearch-project/neural-search/issues/2122) (Dec 9). Waiting for re-review. |
+| OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | vibrantvarun confirmed the fix (Dec 2) and asked for boundary tests; tests added and rebased (Dec 3). Asked for a re-run of a flaky Multi-Node Integ Test (Dec 5). martin-gaievski reviewed (Dec 7) and asked for a follow-up issue about a pre-existing collapse-collector problem; opened as [#2122](https://github.com/opensearch-project/neural-search/issues/2122) (Dec 9). martin-gaievski asked for more boundary tests and a CHANGELOG link fix (Dec 9); added and pushed, rebased onto main (Dec 11). Waiting for re-review. |
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Spring LDAP | [#1951](https://github.com/spring-projects/spring-ldap/pull/1951) | Deprecates the DIGEST-MD5 authentication strategy, citing RFC 6331, and points to simple bind over TLS as the replacement. | Waiting for review. |
 | Argo CD | [#31139](https://github.com/argoproj/argo-cd/pull/31139) | Automatically collapses the application status panel on short windows so more of the tree, network, or list view stays visible. | CI passed, CodeRabbit comments addressed, waiting for review. |
