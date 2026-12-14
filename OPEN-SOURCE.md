@@ -2,7 +2,7 @@
 
 Contributions to other people's projects, grouped by status. Status comes from GitHub and is updated when a PR changes state. An open PR is not an accepted one.
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 **22 merged, 7 open, 4 closed.**
 
@@ -41,9 +41,9 @@ Last updated: 2026-12-13
 | OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | vibrantvarun confirmed the fix (Dec 2) and asked for boundary tests; tests added and rebased (Dec 3). Asked for a re-run of a flaky Multi-Node Integ Test (Dec 5). martin-gaievski reviewed (Dec 7) and asked for a follow-up issue about a pre-existing collapse-collector problem; opened as [#2122](https://github.com/opensearch-project/neural-search/issues/2122) (Dec 9). martin-gaievski asked for more boundary tests and a CHANGELOG link fix (Dec 9); added and pushed, rebased onto main (Dec 11). Waiting for re-review. |
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Argo CD | [#31139](https://github.com/argoproj/argo-cd/pull/31139) | Automatically collapses the application status panel on short windows so more of the tree, network, or list view stays visible. | CI passed, CodeRabbit comments addressed, waiting for review. |
-| Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Approved by YongGoose (Dec 1). Rebased onto latest main (Dec 5). CI is green; ready to merge. |
+| Jenkins Batch Control | [#192](https://github.com/jenkinsci/batch-control-plugin/pull/192) | Makes the JenkinsRule tests wait until the page's background JavaScript has finished before reading the Request Run form, fixing flaky HtmlUnit XPath failures (fix for [#189](https://github.com/jenkinsci/batch-control-plugin/issues/189)). | Approved by YongGoose (Dec 1). Rebased onto latest main (Dec 13); full test suite and CI pass. Ready to merge. |
 | Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Blocked on arm64 spread runners ([#1276](https://github.com/canonical/craft-application/issues/1276)). cmatsuoka merged main into the branch and requested a review (Dec 8); waiting on maintainers. |
-| pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); review comments addressed, waiting for re-review. |
+| pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); addressed. vlsi approved (Dec 13) with minor findings, which were addressed on Dec 14. Waiting for a maintainer to merge. |
 
 ## Closed
 
