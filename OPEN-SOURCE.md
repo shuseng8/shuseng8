@@ -4,7 +4,7 @@ Contributions to other people's projects, grouped by status. Status comes from G
 
 Last updated: 2026-12-15
 
-**23 merged, 6 open, 4 closed.**
+**23 merged, 5 open, 5 closed.**
 
 ## Merged
 
@@ -42,13 +42,13 @@ Last updated: 2026-12-15
 | OpenSearch Neural Search | [#2100](https://github.com/opensearch-project/neural-search/pull/2100) | Reports `hits.total` relation as `gte` only when the hybrid query hit count exceeds `track_total_hits`, matching Lucene's threshold. | vibrantvarun confirmed the fix (Dec 2) and asked for boundary tests; tests added and rebased (Dec 3). Asked for a re-run of a flaky Multi-Node Integ Test (Dec 5). martin-gaievski reviewed (Dec 7) and asked for a follow-up issue about a pre-existing collapse-collector problem; opened as [#2122](https://github.com/opensearch-project/neural-search/issues/2122) (Dec 9). martin-gaievski asked for more boundary tests and a CHANGELOG link fix (Dec 9); added and pushed, rebased onto main (Dec 11). Waiting for re-review. |
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Argo CD | [#31139](https://github.com/argoproj/argo-cd/pull/31139) | Automatically collapses the application status panel on short windows so more of the tree, network, or list view stays visible. | CI passed, CodeRabbit comments addressed, waiting for review. |
-| Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Makes the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Blocked on arm64 spread runners ([#1276](https://github.com/canonical/craft-application/issues/1276)). tigarmo requested changes (Dec 14): the test cannot run until the testcraft snap is published and tested nightly, as Rockcraft does. Waiting on Shubham's decision. |
 | pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); addressed. vlsi approved (Dec 13) with minor findings, which were addressed on Dec 14. Waiting for a maintainer to merge. |
 
 ## Closed
 
 | Project | PR | What it does | State |
 | --- | --- | --- | --- |
+| Canonical Craft Application | [#1291](https://github.com/canonical/craft-application/pull/1291) | Would have made the `CRAFT_BUILD_ON` spread test check that the build really ran on armhf, not just the artifact name (fix for [#1277](https://github.com/canonical/craft-application/issues/1277)). | Closed by us (Dec 15, 2026) after tigarmo's review: the test cannot run until the testcraft snap is published and tested nightly. |
 | Apache Maven Release | [#1548](https://github.com/apache/maven-release/pull/1548) | Would have moved off the MavenProject and artifact APIs deprecated since Maven 3 (fix for [#1547](https://github.com/apache/maven-release/issues/1547)). | Closed by author (Dec 6, 2026): not continuing. |
 | Canonical Tenant Service | [#221](https://github.com/canonical/tenant-service/pull/221) | Would have added an AGENTS.md with the repository architecture and coding guidelines (fix for [#217](https://github.com/canonical/tenant-service/issues/217)). | Closed by nsklikas on Dec 1, 2026: AGENTS.md is a sensitive file they want the team to implement internally; please wait for confirmation on the issue before starting work. |
 | Grafana Beyla | [#3343](https://github.com/grafana/beyla/pull/3343) | Would have added one page for the Linux package install modes and the Alloy-first startup order, linked from the installer prompts (fix for [#3333](https://github.com/grafana/beyla/issues/3333)). | Closed by marctc on Nov 30, 2026: please get the issue assigned first, sign the CLA and commits, and keep PR descriptions shorter. |
