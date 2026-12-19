@@ -2,7 +2,7 @@
 
 Contributions to other people's projects, grouped by status. Status comes from GitHub and is updated when a PR changes state. An open PR is not an accepted one.
 
-Last updated: 2026-12-15
+Last updated: 2026-12-20
 
 **23 merged, 6 open, 5 closed.**
 
@@ -43,7 +43,7 @@ Last updated: 2026-12-15
 | Spring Cloud AWS | [#1734](https://github.com/awspring/spring-cloud-aws/pull/1734) | Clarifies that the Kinesis binder's `shardIteratorType` applies only when a shard has no stored checkpoint, and that setting `TRIM_HORIZON` does not reset existing checkpoints. | Rebased onto main after [#1685](https://github.com/awspring/spring-cloud-aws/pull/1685) merged (Nov 29). Ready for the release. |
 | Argo CD | [#31139](https://github.com/argoproj/argo-cd/pull/31139) | Automatically collapses the application status panel on short windows so more of the tree, network, or list view stays visible. | Rebased onto the latest master on Dec 17 after a merge conflict, resolving an import conflict; CI passed. CodeRabbit comments addressed, waiting for review. |
 | pgJDBC | [#4548](https://github.com/pgjdbc/pgjdbc/pull/4548) | Makes `BlobInputStream` read from its own position after a cancelled read, skip or reset and a rollback to savepoint (fix for [#4541](https://github.com/pgjdbc/pgjdbc/issues/4541)). | vlsi requested changes (Nov 30); addressed. vlsi approved (Dec 13) with minor findings, which were addressed on Dec 14. Waiting for a maintainer to merge. |
-| OpenSearch Migrations | [#3646](https://github.com/opensearch-project/opensearch-migrations/pull/3646) | Exposes the Traffic Replayer request filter as `requestFilterConfig` under `replayerConfig` in the workflow config, and skips requests that SigV4 cannot sign (no Host header, or an unsupported HTTP method) by default on SigV4 targets, recording the skip reason on the tuple (fix for [#3632](https://github.com/opensearch-project/opensearch-migrations/issues/3632)). | Opened Dec 15, 2026; assigned by jzonthemtn. CI passed on the latest commit (74 checks, none failing). jzonthemtn thanked us for the PR (Dec 16). Waiting for review. |
+| OpenSearch Migrations | [#3646](https://github.com/opensearch-project/opensearch-migrations/pull/3646) | Exposes the Traffic Replayer request filter as `requestFilterConfig` under `replayerConfig` in the workflow config, and skips requests that SigV4 cannot sign (no Host header, or an unsupported HTTP method) by default on SigV4 targets, recording the skip reason on the tuple (fix for [#3632](https://github.com/opensearch-project/opensearch-migrations/issues/3632)). | Opened Dec 15, 2026; assigned by jzonthemtn. jzonthemtn merged main into the branch on Dec 19; CI passed on that commit (77 checks, none failing). jzonthemtn thanked us for the PR (Dec 16). Waiting for review. |
 
 ## Closed
 
